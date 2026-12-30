@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Golden Hour: scam response autopilot</title>
+  <meta name="description" content="Student concept prototype: an AI feature for corporate banking that helps an SME act within minutes after it pays a scammer.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="disclaimer">Student concept prototype inspired by DBS IDEAL. Not a DBS product or website. No login, and all companies, people, banks and accounts are fictional.</div>
+
+  <header class="appbar">
+    <div class="appbar-left">
+      <span class="mark" aria-hidden="true">GH</span>
+      <div class="brandtext"><b>Golden Hour</b><span>Scam response autopilot for corporate banking</span></div>
+    </div>
+    <div class="appbar-right">
+      <div id="who"></div>
+      <button class="btn sos" id="sosTop" type="button">I've been scammed</button>
+    </div>
+  </header>
+
+  <div class="shell">
+    <nav class="sidenav" id="sidenav" aria-label="Main menu"></nav>
+
+    <main id="main">
+      <section class="view" id="view-payments" aria-labelledby="h-payments">
+        <div class="page-head">
+          <h1 id="h-payments">Payments</h1>
+          <p>Your company's recent payments and the payments waiting for your approval.</p>
+        </div>
+        <div id="payments"></div>
+      </section>
+
+      <section class="view" id="view-gh" aria-labelledby="h-gh" hidden>
+        <div class="page-head">
+          <h1 id="h-gh">Golden Hour</h1>
+          <p>Tell us what happened. The AI finds the scam payments, pauses what has not left yet, prepares and ranks the recalls, and drafts the police report. People make the final decisions.</p>
+        </div>
+        <div id="gh"></div>
+      </section>
+
+      <section class="view" id="view-desk" aria-labelledby="h-desk" hidden>
+        <div class="page-head">
+          <h1 id="h-desk">Fraud desk (bank staff view)</h1>
+          <p>A bank fraud officer checks every recall that Golden Hour prepares before anything is sent. This is the human in the loop.</p>
+        </div>
+        <div id="desk"></div>
+      </section>
+
+      <section class="view" id="view-results" aria-labelledby="h-results" hidden>
+        <div class="page-head">
+          <h1 id="h-results">Why minutes matter</h1>
+          <p>How the chance of recovery falls over time, and a synthetic pilot of manual response vs Golden Hour.</p>
+        </div>
+        <div id="results"></div>
+      </section>
+
+      <section class="view" id="view-gov" aria-labelledby="h-gov" hidden>
+        <div class="page-head">
+          <h1 id="h-gov">Governance</h1>
+          <p>Who decides what, misuse checks, privacy, the kill switch, the model card and the audit trail.</p>
+        </div>
+        <div id="gov"></div>
+      </section>
+
+      <footer>Models come from <code>model/train_model.py</code> and are trained on synthetic data. Recovery chances and costs are assumptions, not real bank figures.</footer>
+    </main>
+  </div>
+
+  <script src="js/model-weights.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
